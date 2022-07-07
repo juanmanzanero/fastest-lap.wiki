@@ -1,1 +1,1 @@
--(How racing drivers save fuel efficiently: the lift-and-coast technique)[https://github.com/juanmanzanero/fastest-lap/wiki/How-racing-drivers-save-fuel-efficiently:-the-lift-and-coast-technique]
+- [How racing drivers save fuel efficiently: the lift-and-coast technique](https://github.com/juanmanzanero/fastest-lap/wiki/How-racing-drivers-save-fuel-efficiently:-the-lift-and-coast-technique)
